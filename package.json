@@ -2,7 +2,7 @@
   "name": "exam3u-vat-calculator",
   "version": "1.0.0",
   "scripts": {
-    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install --include=dev",
     "build": "cd frontend && npm run build",
     "start": "cd backend && npm start",
     "dev": "cd backend && npm run dev"
